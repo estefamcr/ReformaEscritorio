@@ -1,0 +1,2 @@
+import {createServer} from 'node:http';import {readFileSync} from 'node:fs';
+createServer((q,r)=>{r.setHeader('content-type','text/html; charset=utf-8');r.setHeader('cache-control','no-store');r.end(readFileSync(process.argv[2]))}).listen(8123,'127.0.0.1');

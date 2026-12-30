@@ -1,0 +1,21 @@
+{
+    "name": "maquete",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "externo": "node build-ext.mjs \"../index.html\"", "completa": "node build.mjs \"../completa.html\""
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "esbuild": "^0.28.2",
+        "n8ao": "^2.1.2",
+        "postprocessing": "^6.39.6",
+        "three": "^0.188.0",
+        "three-gpu-pathtracer": "^0.0.31",
+        "three-mesh-bvh": "^0.10.1"
+    },
+    "type": "module"
+}

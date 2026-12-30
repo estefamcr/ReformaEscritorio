@@ -1,0 +1,3 @@
+import { writeFileSync } from 'node:fs'; import { Kit } from './src/kit.js'; import { casa, telhado } from './src/casa.js'; import { moveisPlanta, moveisIlustrativos } from './src/moveis.js'; import { PAREDES, PILARES, PORTAS } from './src/planta.js';
+const k = new Kit(); casa(k); moveisPlanta(k); moveisIlustrativos(k);
+writeFileSync('solidos.json', JSON.stringify({ paredes: PAREDES, pilares: PILARES, portas: PORTAS, s: k.solidos.map(s => [s.g, s.x0 * 100 + 410, s.z0 * 100 + 915, s.x1 * 100 + 410, s.z1 * 100 + 915]) }));
