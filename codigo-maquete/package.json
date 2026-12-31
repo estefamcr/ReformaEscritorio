@@ -4,7 +4,7 @@
     "description": "",
     "main": "index.js",
     "scripts": {
-        "externo": "node build-ext.mjs \"../index.html\"", "completa": "node build.mjs \"../completa.html\""
+        "externo": "node build-ext.mjs \"../externo.html\"", "completa": "node build.mjs \"../completa.html\""
     },
     "keywords": [],
     "author": "",

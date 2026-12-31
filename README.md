@@ -1,11 +1,11 @@
 # Reforma do escritório: maquete 3D
 
-`index.html` é o estudo externo 03 e funciona sozinho no navegador.
+`index.html` é a maquete completa, com mobília, e funciona sozinha no navegador.
 
-Para gerar de novo, com Node.js, dentro de `codigo-maquete`:
+`codigo-maquete` guarda o código de versões anteriores e **não** gera o `index.html` atual. Com Node.js, dentro dessa pasta:
 
 - `npm ci` (só na primeira vez)
-- `npm run externo` atualiza `index.html`
-- `npm run completa` gera `completa.html`, a maquete com mobília
+- `npm run externo` gera `externo.html`, o estudo externo
+- `npm run completa` gera `completa.html`, a primeira maquete com mobília
 
 Maquete de visualização, não é projeto executivo.
